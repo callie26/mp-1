@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Projects | Resume</title>
+        <link rel="stylesheet" type="text/css" href="styles.css">
+    </head>
+    <body>
+
+        <div id="page_wrapper">
+
+            <!--Header starts here-->
+            <header>
+                <h1>Callie Liu</h1>
+                <p>My Online Resume</p>
+            </header>
+            <!--Header ends here-->
+
+            <div id="nav-main">
+
+                <!--Navigation starts here-->
+                <nav>
+                    <ul>
+                        <li> <a href="index.html">Home</a> </li>
+                        <li> <a href="education.html">Education</a> </li>
+                        <li> <a href="work-experience.html">Work Experience</a> </li>
+                        <li> <a href="projects.html">Projects</a> </li>
+                        <li> <a href="volunteer-experience.html">Volunteer Experience</a> </li>
+                        <li> <a href="additional-skills.html">Additional Skills</a> </li>
+                    </ul>
+                </nav>
+                <!--Navigation ends here-->
+
+                <!--Main starts here-->
+                <main>
+                    <h3>Projects</h3>
+
+                    <div id="calculator">
+                        <h4>Calculator: </h4>
+                        <!--Calculator inputs-->
+                        <div id="inputs">
+                            <label for="first-number">First Number:</label>
+                            <input type="text" id="first-number">
+                            <label for="second-number">Second Number:</label>
+                            <input type="text" id="second-number">
+                        </div>
+
+                        <!--Calculator buttons-->
+                        <div id="buttons">
+                            <button onclick="addition()"> + </button>
+                            <button onclick="subtraction()"> - </button>
+                            <button onclick="multiplication()"> * </button>
+                            <button onclick="division()"> / </button>
+                            <button onclick="power()"> ** </button>
+                            <button onclick="clearInputs()">Clear</button>
+                        </div>
+
+                        <!--Calculator output text-->
+                        <h3 id="output"></h3>
+                    </div>
+                </main>
+                <!--Main ends here-->
+            </div>
+
+            <!--Footer starts here-->
+            <footer>
+                <p>
+                    All Rights Reserved by Callie Liu <a href="">Credits</a> &copy;
+                </p>
+            </footer>
+            <!--Footer ends here-->
+        </div>
+        <!--link external .js file-->
+        <script src="projects.js"></script>
+    </body>
+</html>

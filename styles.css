@@ -1,0 +1,266 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+}
+
+/*Centering the page*/
+#page_wrapper{
+    width: 80vw;
+    margin: 0 auto;
+}
+
+/*Header starts*/
+header{
+    padding: 1%;
+    background-color: cornflowerblue;
+    color: white;
+    font: normal small-caps normal calc(2px + 1.5vw) Tahoma, Helvetica, Arial, sans-serif;  /*fonts taken from https://www.w3.org/Style/Examples/007/fonts.en.html*/
+}
+/*Header ends*/
+
+/*Two column container starts:*/
+#nav-main{
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+}
+
+nav{
+    background-color: #b6d7fc;
+    width: 30%;
+}
+
+nav ul{
+    list-style: none;
+    padding-left: 0;
+}
+
+nav li{
+    width: 80%;
+    background-color: aliceblue;
+    padding: 5%;
+    margin: 15% auto;
+    text-align: center;
+}
+
+nav a{
+    font-style: normal;
+    font-variant: normal;
+    font-weight: bold;
+    font-size: calc(2px + 1.3vw);
+    font-family: Verdana, Arial, sans-serif;
+    color: #566b8c;
+}
+
+main{
+    padding: 1% 2%;
+    height: 110vh;
+    background-color: #f2f8ff;
+    width: 70%;
+}
+
+main h3{
+    text-align: center;
+    margin: 2% 0;
+    font: normal normal normal calc(2px + 1.85vw) "Gill Sans", Helvetica, Arial, sans-serif;
+    color: cornflowerblue;
+}
+
+main img{
+    display: block;
+    margin: auto;
+    padding-bottom: 2%;
+    max-width: 40%;
+}
+
+#about-me p{
+    font-size: calc(2px + 1vw);
+    color: #314052;
+    padding: 2%;
+}
+
+main p{
+    font-size: calc(2px + 1.3vw);
+    color: #314052;
+    padding: 2%;
+}
+
+main li{
+    font-size: calc(2px + 1vw);
+    color: #314052;
+}
+
+main ul{
+    list-style-type: disc; /* changes shape of bullet points :https://www.w3schools.com/cssref/pr_list-style-type.php*/
+    margin: 1.5%;
+}
+
+table{
+    font-size: calc(2px + 1.3vw);
+    color: #314052;
+    display: block;
+    margin: 5% 0;
+}
+
+table td{
+    padding: 7%;
+}
+
+/*Start formatting calculator*/
+#calculator{
+    border: calc(2px + 1vw) dotted #de4eae;
+    background-color: #f7bee4;
+    width: 100%;
+    font: normal normal normal calc(2px + 1vw) "Gill Sans", Helvetica, Arial, sans-serif;
+    margin: 10% 0;
+    padding: 5%;
+}
+
+h4{
+    font-size: calc(2px + 1.3vw);
+}
+
+#inputs{
+    display: flex;
+    flex-direction: column;
+    margin: 5%;
+}
+
+label{
+    margin: 2% auto;
+}
+
+input{
+    width: 20%;
+    margin: auto;
+    padding: 3%;
+}
+
+#buttons{
+    text-align: center;
+}
+
+button{
+    border-radius: 25%;
+    font-size: calc(2px + 1.3vw);
+    margin: 0 0.5%;
+    border: 2px solid #de26ad;
+    background-color: #ffe8f9;
+}
+/*Two column container ends*/
+
+footer{
+    background-color: #566b8c;
+    text-align: center;
+    padding: 1%;
+    color: white;
+}
+
+footer a{
+    color: #b6d7fc;
+}
+
+/* tablet view */
+@media screen and (max-width: 1000px) {
+    main p{
+        font-size: calc(2px + 1.4vw);
+        color: #314052;
+        padding: 2%;
+        line-height: 170%;
+    }
+
+    #about-me p{
+        font-size: calc(2px + 1.4vw);
+        color: #314052;
+        padding: 2%;
+        line-height: 100%;
+    }
+
+    main li{
+        font-size: calc(2px + 1.3vw);
+        color: #314052;
+        line-height: 110%;
+    }
+
+    table{
+        font-size: calc(2px + 1.4vw);
+        color: #314052;
+        line-height: 300%;
+    }
+
+    #calculator{
+        border: calc(2px + 1vw) dotted #de4eae;
+        background-color: #f7bee4;
+        width: 100%;
+        font: normal normal normal calc(2px + 1vw) "Gill Sans", Helvetica, Arial, sans-serif;
+        margin: 20% 0;
+        padding: 15%;
+    }
+}
+
+/* mobile view */
+@media screen and (max-width: 750px) {
+    #nav-main{
+        display: flex;
+        flex-direction: column;
+    }
+
+    nav{
+        width: 100%;
+    }
+
+    nav ul{
+        display: flex;
+        flex-direction: row;
+    }
+
+    nav li{
+        width: 18%;
+        padding: 1%;
+        margin: 1%;
+    }
+
+    header{
+        text-align: center;
+    }
+
+    main{
+        width: 100%;
+        height: 100vh;
+    }
+
+    main p{
+        font-size: calc(2px + 1.4vw);
+        color: #314052;
+        padding: 2%;
+        line-height: 250%;
+    }
+
+    #about-me p{
+        font-size: calc(2px + 1.4vw);
+        color: #314052;
+        padding: 2%;
+        line-height: 150%;
+    }
+
+    main li{
+        font-size: calc(2px + 1.3vw);
+        color: #314052;
+        line-height: 140%;
+    }
+
+    table{
+        font-size: calc(2px + 1.4vw);
+        color: #314052;
+        line-height: 500%;
+    }
+
+    #calculator{
+        border: calc(2px + 1vw) dotted #de4eae;
+        background-color: #f7bee4;
+        width: 100%;
+        font: normal normal normal calc(2px + 1vw) "Gill Sans", Helvetica, Arial, sans-serif;
+        margin: 20% 0;
+        padding: 20%;
+    }
+}
